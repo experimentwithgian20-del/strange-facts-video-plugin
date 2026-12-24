@@ -30,3 +30,7 @@ Then say: `make me a weird fact video`. Claude asks for your yes on the topic, s
 - `beavers/`, `mike/`, `wojtek/`: three more example films. `beavers/` is the template for new ones.
 
 Facts in the example scripts were checked from web search results, not always from the full sources. See each `SCRIPT.md`. Code by others is credited in `THIRD_PARTY.md`.
+
+## Licence
+
+MIT, see `LICENSE`: use it, change it and share it, and keep the copyright notice. Parts made by others are listed in `THIRD_PARTY.md`.

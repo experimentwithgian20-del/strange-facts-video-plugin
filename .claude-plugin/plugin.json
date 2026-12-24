@@ -1,6 +1,7 @@
 {
   "name": "strange-facts-video",
-  "version": "1.0.0",
+  "version": "1.0.1",
+  "license": "MIT",
   "description": "Makes one-minute vertical \"strange but true\" history cartoons: 3D Blender animals, flat cartoon people, voice, music and captions.",
   "author": { "name": "experimentwithgian20-del" }
 }
