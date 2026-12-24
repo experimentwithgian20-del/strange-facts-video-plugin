@@ -1,0 +1,8 @@
+// design samples -> <outdir>/<name>.png   usage: node design/tools/wojtek_options.mjs <outdir>
+import { build } from "esbuild"; import fs from "node:fs"; import { fileURLToPath } from "node:url"; import { createRequire } from "node:module"; const { chromium } = createRequire(import.meta.url)(process.env.PW || "playwright");
+const J = { b1: { who: "bear", tag: true }, b2: { who: "bear", cap: "beret", mouth: "grin", tag: true }, b3: { who: "bear", cap: "helmet", bag: true }, b4: { who: "bear", cap: "side", arms: "salute", scarf: "#b5483c", mouth: "smile" }, b5: { who: "bear", cap: "beret", bag: true, arms: "wave", mouth: "grin", stripes: 2, fur: "#7a4c2c" },
+  cub: { who: "bear", cub: true, arms: "up", mouth: "grin" }, s1: { who: "soldier", coat: "#8b8250", pants: "#7b7347", skin: "#ffdcbc", cap: "beret", mouth: "smile", look: 0 }, s2: { who: "soldier", coat: "#857a4c", pants: "#756c44", skin: "#f3c79f", cap: "helmet", stache: true, mouth: "none", look: 0 }, s3: { who: "soldier", coat: "#8b8250", pants: "#7b7347", skin: "#f0c8a0", cap: "side", arms: "wave", mouth: "smile", look: 0 } };
+const r = await build({ entryPoints: [fileURLToPath(new URL("options.ts", import.meta.url))], bundle: true, write: false, format: "iife" }), b = await chromium.launch(), pg = await b.newPage(); pg.on("pageerror", (e) => console.error(String(e)));
+await pg.setContent(`<body><script>${r.outputFiles[0].text}</script></body>`); await pg.waitForFunction("window.done"); fs.mkdirSync(process.argv[2], { recursive: true });
+for (const n in J) fs.writeFileSync(`${process.argv[2]}/${n}.png`, Buffer.from((await pg.evaluate((q) => window.pose(q), J[n])).split(",")[1], "base64"));
+await b.close(); console.log(Object.keys(J).length, "samples");

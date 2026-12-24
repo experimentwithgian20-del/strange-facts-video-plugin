@@ -1,0 +1,987 @@
+[
+{
+"word": "In",
+"start": 0.08,
+"end": 0.14
+},
+{
+"word": "1948,",
+"start": 0.14,
+"end": 0.7
+},
+{
+"word": "beavers",
+"start": 1.58,
+"end": 2.02
+},
+{
+"word": "fell",
+"start": 2.02,
+"end": 2.28
+},
+{
+"word": "from",
+"start": 2.28,
+"end": 2.52
+},
+{
+"word": "the",
+"start": 2.52,
+"end": 2.64
+},
+{
+"word": "sky…",
+"start": 2.64,
+"end": 2.94
+},
+{
+"word": "on",
+"start": 2.94,
+"end": 3.46
+},
+{
+"word": "purpose.",
+"start": 3.46,
+"end": 3.86
+},
+{
+"word": "In",
+"start": 4.26,
+"end": 4.32
+},
+{
+"word": "Idaho,",
+"start": 4.32,
+"end": 4.68
+},
+{
+"word": "people",
+"start": 5.06,
+"end": 5.3
+},
+{
+"word": "were",
+"start": 5.3,
+"end": 5.44
+},
+{
+"word": "building",
+"start": 5.44,
+"end": 5.72
+},
+{
+"word": "new",
+"start": 5.72,
+"end": 5.94
+},
+{
+"word": "homes",
+"start": 5.94,
+"end": 6.34
+},
+{
+"word": "by",
+"start": 6.34,
+"end": 6.7
+},
+{
+"word": "a",
+"start": 6.7,
+"end": 6.82
+},
+{
+"word": "lake.",
+"start": 6.82,
+"end": 7.0
+},
+{
+"word": "But",
+"start": 7.58,
+"end": 7.68
+},
+{
+"word": "the",
+"start": 7.68,
+"end": 7.76
+},
+{
+"word": "beavers",
+"start": 7.76,
+"end": 8.22
+},
+{
+"word": "lived",
+"start": 8.22,
+"end": 8.46
+},
+{
+"word": "there",
+"start": 8.46,
+"end": 8.74
+},
+{
+"word": "first,",
+"start": 8.74,
+"end": 9.06
+},
+{
+"word": "and",
+"start": 9.5,
+"end": 9.64
+},
+{
+"word": "they",
+"start": 9.64,
+"end": 9.76
+},
+{
+"word": "kept",
+"start": 9.76,
+"end": 9.94
+},
+{
+"word": "flooding",
+"start": 9.94,
+"end": 10.32
+},
+{
+"word": "everything.",
+"start": 10.32,
+"end": 10.76
+},
+{
+"word": "So",
+"start": 11.18,
+"end": 11.26
+},
+{
+"word": "the",
+"start": 11.26,
+"end": 11.36
+},
+{
+"word": "state",
+"start": 11.36,
+"end": 11.54
+},
+{
+"word": "wanted",
+"start": 11.54,
+"end": 11.86
+},
+{
+"word": "to",
+"start": 11.86,
+"end": 12.06
+},
+{
+"word": "move",
+"start": 12.06,
+"end": 12.28
+},
+{
+"word": "them,",
+"start": 12.28,
+"end": 12.52
+},
+{
+"word": "deep",
+"start": 12.52,
+"end": 13.08
+},
+{
+"word": "into",
+"start": 13.08,
+"end": 13.36
+},
+{
+"word": "the",
+"start": 13.36,
+"end": 13.5
+},
+{
+"word": "mountains.",
+"start": 13.5,
+"end": 13.84
+},
+{
+"word": "But",
+"start": 14.354,
+"end": 14.4
+},
+{
+"word": "there",
+"start": 14.4,
+"end": 14.52
+},
+{
+"word": "were",
+"start": 14.52,
+"end": 14.64
+},
+{
+"word": "no",
+"start": 14.64,
+"end": 14.86
+},
+{
+"word": "roads.",
+"start": 14.86,
+"end": 15.18
+},
+{
+"word": "And",
+"start": 15.92,
+"end": 16.0
+},
+{
+"word": "the",
+"start": 16.0,
+"end": 16.08
+},
+{
+"word": "horses",
+"start": 16.08,
+"end": 16.32
+},
+{
+"word": "and",
+"start": 16.32,
+"end": 16.68
+},
+{
+"word": "mules",
+"start": 16.68,
+"end": 16.94
+},
+{
+"word": "hated",
+"start": 16.94,
+"end": 17.32
+},
+{
+"word": "carrying",
+"start": 17.32,
+"end": 17.62
+},
+{
+"word": "angry,",
+"start": 17.62,
+"end": 18.32
+},
+{
+"word": "smelly",
+"start": 18.5,
+"end": 18.9
+},
+{
+"word": "beavers.",
+"start": 18.9,
+"end": 19.46
+},
+{
+"word": "Then",
+"start": 19.794,
+"end": 19.86
+},
+{
+"word": "a",
+"start": 19.86,
+"end": 19.92
+},
+{
+"word": "man",
+"start": 19.92,
+"end": 20.2
+},
+{
+"word": "named",
+"start": 20.2,
+"end": 20.5
+},
+{
+"word": "Elmo",
+"start": 20.5,
+"end": 20.9
+},
+{
+"word": "Heter",
+"start": 20.9,
+"end": 21.12
+},
+{
+"word": "had",
+"start": 21.12,
+"end": 21.46
+},
+{
+"word": "an",
+"start": 21.46,
+"end": 21.56
+},
+{
+"word": "idea.",
+"start": 21.56,
+"end": 21.88
+},
+{
+"word": "What",
+"start": 22.52,
+"end": 22.58
+},
+{
+"word": "if",
+"start": 22.58,
+"end": 22.7
+},
+{
+"word": "they",
+"start": 22.7,
+"end": 22.86
+},
+{
+"word": "fly?",
+"start": 22.86,
+"end": 23.12
+},
+{
+"word": "The",
+"start": 23.46,
+"end": 23.5
+},
+{
+"word": "war",
+"start": 23.5,
+"end": 23.72
+},
+{
+"word": "was",
+"start": 23.72,
+"end": 23.96
+},
+{
+"word": "over,",
+"start": 23.96,
+"end": 24.36
+},
+{
+"word": "and",
+"start": 24.6,
+"end": 24.82
+},
+{
+"word": "there",
+"start": 24.82,
+"end": 24.94
+},
+{
+"word": "were",
+"start": 24.94,
+"end": 25.04
+},
+{
+"word": "lots",
+"start": 25.04,
+"end": 25.32
+},
+{
+"word": "of",
+"start": 25.32,
+"end": 25.5
+},
+{
+"word": "parachutes",
+"start": 25.5,
+"end": 26.06
+},
+{
+"word": "left.",
+"start": 26.06,
+"end": 26.24
+},
+{
+"word": "His",
+"start": 26.66,
+"end": 26.74
+},
+{
+"word": "first",
+"start": 26.74,
+"end": 26.94
+},
+{
+"word": "plan",
+"start": 26.94,
+"end": 27.3
+},
+{
+"word": "was",
+"start": 27.3,
+"end": 27.6
+},
+{
+"word": "a",
+"start": 27.6,
+"end": 27.72
+},
+{
+"word": "box",
+"start": 27.72,
+"end": 27.94
+},
+{
+"word": "made",
+"start": 27.94,
+"end": 28.3
+},
+{
+"word": "of",
+"start": 28.3,
+"end": 28.48
+},
+{
+"word": "willow",
+"start": 28.48,
+"end": 28.8
+},
+{
+"word": "branches.",
+"start": 28.8,
+"end": 29.1
+},
+{
+"word": "But",
+"start": 29.66,
+"end": 29.96
+},
+{
+"word": "beavers",
+"start": 29.96,
+"end": 30.38
+},
+{
+"word": "eat",
+"start": 30.38,
+"end": 30.68
+},
+{
+"word": "willow.",
+"start": 30.68,
+"end": 31.18
+},
+{
+"word": "They",
+"start": 31.66,
+"end": 31.8
+},
+{
+"word": "could",
+"start": 31.8,
+"end": 31.92
+},
+{
+"word": "chew",
+"start": 31.92,
+"end": 32.12
+},
+{
+"word": "their",
+"start": 32.12,
+"end": 32.38
+},
+{
+"word": "way",
+"start": 32.38,
+"end": 32.54
+},
+{
+"word": "out,",
+"start": 32.54,
+"end": 32.92
+},
+{
+"word": "inside",
+"start": 32.92,
+"end": 33.24
+},
+{
+"word": "the",
+"start": 33.24,
+"end": 33.64
+},
+{
+"word": "plane!",
+"start": 33.64,
+"end": 33.9
+},
+{
+"word": "So",
+"start": 34.26,
+"end": 34.34
+},
+{
+"word": "he",
+"start": 34.34,
+"end": 34.44
+},
+{
+"word": "built",
+"start": 34.44,
+"end": 34.62
+},
+{
+"word": "a",
+"start": 34.62,
+"end": 34.88
+},
+{
+"word": "wooden",
+"start": 34.88,
+"end": 35.08
+},
+{
+"word": "box",
+"start": 35.08,
+"end": 35.46
+},
+{
+"word": "that",
+"start": 35.46,
+"end": 35.78
+},
+{
+"word": "popped",
+"start": 35.78,
+"end": 35.98
+},
+{
+"word": "open",
+"start": 35.98,
+"end": 36.32
+},
+{
+"word": "when",
+"start": 36.32,
+"end": 36.68
+},
+{
+"word": "it",
+"start": 36.68,
+"end": 36.78
+},
+{
+"word": "hit",
+"start": 36.78,
+"end": 36.9
+},
+{
+"word": "the",
+"start": 36.9,
+"end": 37.04
+},
+{
+"word": "ground.",
+"start": 37.04,
+"end": 37.32
+},
+{
+"word": "To",
+"start": 37.689,
+"end": 37.76
+},
+{
+"word": "test",
+"start": 37.76,
+"end": 38.0
+},
+{
+"word": "it,",
+"start": 38.0,
+"end": 38.28
+},
+{
+"word": "he",
+"start": 38.48,
+"end": 38.54
+},
+{
+"word": "picked",
+"start": 38.54,
+"end": 38.74
+},
+{
+"word": "an",
+"start": 38.74,
+"end": 38.92
+},
+{
+"word": "old",
+"start": 38.92,
+"end": 39.06
+},
+{
+"word": "beaver,",
+"start": 39.06,
+"end": 39.56
+},
+{
+"word": "and",
+"start": 39.56,
+"end": 40.04
+},
+{
+"word": "named",
+"start": 40.04,
+"end": 40.24
+},
+{
+"word": "him",
+"start": 40.24,
+"end": 40.54
+},
+{
+"word": "Geronimo.",
+"start": 40.54,
+"end": 41.18
+},
+{
+"word": "They",
+"start": 41.518,
+"end": 41.58
+},
+{
+"word": "dropped",
+"start": 41.58,
+"end": 41.76
+},
+{
+"word": "him,",
+"start": 41.76,
+"end": 42.12
+},
+{
+"word": "again,",
+"start": 42.12,
+"end": 42.44
+},
+{
+"word": "and",
+"start": 42.44,
+"end": 42.8
+},
+{
+"word": "again,",
+"start": 42.8,
+"end": 43.12
+},
+{
+"word": "and",
+"start": 43.12,
+"end": 43.46
+},
+{
+"word": "again.",
+"start": 43.46,
+"end": 43.76
+},
+{
+"word": "In",
+"start": 44.34,
+"end": 44.56
+},
+{
+"word": "the",
+"start": 44.56,
+"end": 44.68
+},
+{
+"word": "end,",
+"start": 44.68,
+"end": 44.92
+},
+{
+"word": "he",
+"start": 44.98,
+"end": 45.14
+},
+{
+"word": "just",
+"start": 45.14,
+"end": 45.32
+},
+{
+"word": "walked",
+"start": 45.32,
+"end": 45.62
+},
+{
+"word": "back",
+"start": 45.62,
+"end": 45.96
+},
+{
+"word": "into",
+"start": 45.96,
+"end": 46.2
+},
+{
+"word": "his",
+"start": 46.2,
+"end": 46.36
+},
+{
+"word": "box.",
+"start": 46.36,
+"end": 46.64
+},
+{
+"word": "Then",
+"start": 47.11,
+"end": 47.22
+},
+{
+"word": "came",
+"start": 47.22,
+"end": 47.44
+},
+{
+"word": "the",
+"start": 47.44,
+"end": 47.66
+},
+{
+"word": "real",
+"start": 47.66,
+"end": 47.84
+},
+{
+"word": "thing.",
+"start": 47.84,
+"end": 48.28
+},
+{
+"word": "Seventy-six",
+"start": 48.28,
+"end": 49.28
+},
+{
+"word": "beavers,",
+"start": 49.28,
+"end": 50.08
+},
+{
+"word": "floating",
+"start": 50.08,
+"end": 50.4
+},
+{
+"word": "down",
+"start": 50.4,
+"end": 50.84
+},
+{
+"word": "into",
+"start": 50.84,
+"end": 51.02
+},
+{
+"word": "the",
+"start": 51.02,
+"end": 51.18
+},
+{
+"word": "wild.",
+"start": 51.18,
+"end": 51.5
+},
+{
+"word": "And",
+"start": 51.908,
+"end": 51.96
+},
+{
+"word": "seventy-five",
+"start": 51.96,
+"end": 52.42
+},
+{
+"word": "of",
+"start": 52.42,
+"end": 52.9
+},
+{
+"word": "them",
+"start": 52.9,
+"end": 53.04
+},
+{
+"word": "made",
+"start": 53.04,
+"end": 53.36
+},
+{
+"word": "it.",
+"start": 53.36,
+"end": 53.5
+},
+{
+"word": "Geronimo",
+"start": 53.78,
+"end": 54.04
+},
+{
+"word": "got",
+"start": 54.04,
+"end": 54.32
+},
+{
+"word": "a",
+"start": 54.32,
+"end": 54.46
+},
+{
+"word": "reward:",
+"start": 54.46,
+"end": 54.74
+},
+{
+"word": "a",
+"start": 55.34,
+"end": 55.44
+},
+{
+"word": "new",
+"start": 55.44,
+"end": 55.58
+},
+{
+"word": "home,",
+"start": 55.58,
+"end": 55.9
+},
+{
+"word": "with",
+"start": 55.9,
+"end": 56.24
+},
+{
+"word": "three",
+"start": 56.24,
+"end": 56.48
+},
+{
+"word": "lady",
+"start": 56.48,
+"end": 56.76
+},
+{
+"word": "beavers.",
+"start": 56.76,
+"end": 57.26
+},
+{
+"word": "One",
+"start": 57.625,
+"end": 57.72
+},
+{
+"word": "year",
+"start": 57.72,
+"end": 57.9
+},
+{
+"word": "later,",
+"start": 57.9,
+"end": 58.22
+},
+{
+"word": "the",
+"start": 58.56,
+"end": 58.62
+},
+{
+"word": "beavers",
+"start": 58.62,
+"end": 58.98
+},
+{
+"word": "had",
+"start": 58.98,
+"end": 59.14
+},
+{
+"word": "built",
+"start": 59.14,
+"end": 59.36
+},
+{
+"word": "dams,",
+"start": 59.36,
+"end": 59.62
+},
+{
+"word": "and",
+"start": 59.62,
+"end": 60.08
+},
+{
+"word": "homes.",
+"start": 60.08,
+"end": 60.36
+},
+{
+"word": "And",
+"start": 60.833,
+"end": 60.88
+},
+{
+"word": "their",
+"start": 60.88,
+"end": 61.0
+},
+{
+"word": "great-great-grandkids",
+"start": 61.0,
+"end": 62.08
+},
+{
+"word": "are",
+"start": 62.08,
+"end": 62.26
+},
+{
+"word": "probably",
+"start": 62.26,
+"end": 62.56
+},
+{
+"word": "still",
+"start": 62.56,
+"end": 62.98
+},
+{
+"word": "there",
+"start": 62.98,
+"end": 63.2
+},
+{
+"word": "today.",
+"start": 63.2,
+"end": 63.58
+},
+{
+"word": "Best",
+"start": 64.26,
+"end": 64.26
+},
+{
+"word": "flight",
+"start": 64.26,
+"end": 64.54
+},
+{
+"word": "ever.",
+"start": 64.54,
+"end": 64.94
+}
+]

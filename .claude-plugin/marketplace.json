@@ -1,0 +1,8 @@
+{
+  "name": "strange-facts",
+  "description": "Strange but true history cartoon videos, made with Claude.",
+  "owner": { "name": "experimentwithgian20-del" },
+  "plugins": [
+    { "name": "strange-facts-video", "source": "./", "description": "Makes one-minute vertical \"strange but true\" history cartoons." }
+  ]
+}

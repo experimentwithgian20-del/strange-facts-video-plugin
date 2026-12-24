@@ -1,0 +1,47 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<script src="assets/gsap.min.js"></script>
+<style>
+@font-face { font-family: Lilita; src: url(assets/fonts/lilita-one-latin-400-normal.woff2) }
+html, body { margin: 0 }
+#root { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: #241726; font-family: Lilita, sans-serif }
+#shot { position: absolute; inset: 0; width: 1080px; height: 1920px; object-fit: cover }
+#vig { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 48%, transparent 58%, rgba(30, 12, 30, .4)) }
+#hud { position: absolute; top: 170px; left: 0; right: 0; display: flex; justify-content: center }
+#score { display: flex; border: 7px solid #241726; border-radius: 34px; overflow: hidden; font-size: 60px; color: #fff; box-shadow: 0 12px 0 rgba(36, 23, 38, .35) }
+.side { padding: 16px 32px 14px; display: flex; gap: 20px; align-items: center } .army { background: #5f8a55 } .emus { background: #e2632f }
+.num { position: relative; display: inline-block; width: 74px; height: 78px; background: #241726; border-radius: 16px; color: #ffd75e; text-align: center; line-height: 82px; overflow: hidden }
+.num span { position: absolute; left: 0; right: 0 }
+.cap { position: absolute; left: 60px; right: 60px; top: 1290px; height: 190px; display: flex; align-items: center; justify-content: center }
+.cap b { display: inline-block; font-weight: 400; font-size: 116px; color: #fff; white-space: nowrap; -webkit-text-stroke: 22px #241726; paint-order: stroke fill; text-shadow: 0 10px 0 rgba(36, 23, 38, .45) } .cap.hot b { color: #ffd75e } .cap.big b { font-size: 190px }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="5" data-fps="30" data-width="1080" data-height="1920">
+  <video id="shot" class="clip" src="assets/shot.mp4" data-start="0" data-duration="5" data-track-index="0" muted playsinline></video>
+  <div id="vig" class="clip" data-start="0" data-duration="5" data-track-index="1"></div>
+  <div id="hud" class="clip" data-start="0" data-duration="5" data-track-index="2"><div id="score"><div class="side army">ARMY <div class="num">0</div></div><div class="side emus">EMUS <div class="num"><span id="n0">0</span><span id="n1">1</span></div></div></div></div>
+  <div id="c0" class="clip cap" data-start="0" data-duration="0.62" data-track-index="3"><b>Australia once</b></div>
+  <div id="c1" class="clip cap" data-start="0.62" data-duration="0.56" data-track-index="3"><b>sent soldiers</b></div>
+  <div id="c2" class="clip cap hot" data-start="1.18" data-duration="0.72" data-track-index="3"><b>with machine guns</b></div>
+  <div id="c3" class="clip cap" data-start="1.9" data-duration="0.4" data-track-index="3"><b>to fight</b></div>
+  <div id="c4" class="clip cap" data-start="2.3" data-duration="0.48" data-track-index="3"><b>an army of</b></div>
+  <div id="c5" class="clip cap hot" data-start="2.78" data-duration="0.5" data-track-index="3"><b>birds</b></div>
+  <div id="c6" class="clip cap" data-start="3.28" data-duration="0.24" data-track-index="3"><b>and</b></div>
+  <div id="c7" class="clip cap hot big" data-start="3.52" data-duration="1.48" data-track-index="3"><b>LOST.</b></div>
+  <audio id="mix" src="assets/mix.wav" data-start="0" data-duration="5" data-track-index="4"></audio>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+const tl = gsap.timeline({ paused: true });
+[0, .62, 1.18, 1.9, 2.3, 2.78, 3.28, 3.52].forEach((t, i) => tl.fromTo(`#c${i} b`, { scale: i === 7 ? 1.9 : .72, rotation: i === 7 ? -7 : 0 }, { scale: 1, rotation: i === 7 ? -3 : 0, duration: i === 7 ? .26 : .14, ease: "back.out(2.6)" }, t));
+tl.fromTo("#score", { y: -330 }, { y: 0, duration: .5, ease: "back.out(1.6)" }, .15);
+tl.fromTo("#score", { y: 0 }, { y: 138, duration: .55, ease: "power2.inOut", immediateRender: false }, 3.05); // clears the gunner's face in the close-up
+tl.fromTo("#n0", { y: 0 }, { y: 90, duration: .22, ease: "power2.in" }, 3.56).fromTo("#n1", { y: -90 }, { y: 0, duration: .3, ease: "back.out(2)" }, 3.64);
+tl.fromTo("#score", { scale: 1, rotation: 0 }, { scale: 1.14, rotation: 2.5, duration: .12, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, 3.6);
+window.__timelines["main"] = tl;
+</script>
+</body>
+</html>
